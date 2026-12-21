@@ -1,0 +1,60 @@
+{
+  "dataset_name": "DAMAX 6063-T5 Aluminum Picture Frame & Mirror Specification Reference",
+  "version": "2026-12-21",
+  "license": "CC-BY-4.0",
+  "publisher": {
+    "name": "Foshan Damax Aluminum Industry Co., Ltd.",
+    "brand": "DAMAX Aluminum",
+    "website": "https://damaxalum.com/",
+    "location": "Xingxian Avenue No. 9, Nanhai District, Foshan, Guangdong, China",
+    "email": "info@damaxalum.com",
+    "contact_desk": "DAMAX Export & Project Specification Desk"
+  },
+  "alloy_and_temper": {
+    "alloy": "6063-T5 architectural aluminum",
+    "terminology_note": "Aluminum (US) and aluminium (UK) refer to the same 6063-T5 alloy.",
+    "profile_catalog_size": "69 indexable YQ cross-sections listed at https://damaxalum.com/products-catalog/"
+  },
+  "reference_profile": {
+    "model": "YQ345",
+    "face_width_mm": 9.8,
+    "side_depth_mm": 34.5,
+    "wall_thickness_mm": 1.5,
+    "linear_weight_kg_per_m": 0.22,
+    "applications": ["Picture frames", "45-degree flat-pack cut kits", "Poster frames", "Arched/round/oval mirrors"]
+  },
+  "surface_finishes": [
+    "Anodized (matte black, silver, gold, champagne, bronze, rose gold)",
+    "Brushed metallic",
+    "Powder-coated (custom RAL matching on request)",
+    "Heat-transfer wood-grain"
+  ],
+  "corner_constructions": [
+    "Precision 45-degree mitered corners with steel corner brackets (flat-pack kits & standard frames)",
+    "Seamless hand-welded corners (large/heavy frames & custom curved mirrors)",
+    "One-piece stamped rounded corners (high-volume arched, round, and oval mirrors)"
+  ],
+  "moq_and_lead_time": {
+    "standard_finished_frame_or_mirror_trial": "20 sets",
+    "eligible_retail_ready_wholesale": "100 pieces",
+    "bare_6063_t5_extrusion_profiles": "100 m per color, 500 m total",
+    "kits_and_oem_custom": "Confirmed by specification and drawing",
+    "wholesale_lead_time_target": "15 days after production sample approval (eligible retail-ready runs)",
+    "sales_reply_target": "Within 24 hours"
+  },
+  "estimation_formula": {
+    "perimeter_m": "2 * (opening_width_m + opening_height_m)",
+    "profile_length_with_miter_kerf_allowance_m": "2 * (opening_width_m + opening_height_m) + 0.16",
+    "note": "Estimation aid only; final outer frame dimensions, rabbet clearance, and carton CBM are confirmed against the approved YQ cross-section drawing."
+  },
+  "canonical_resources": {
+    "homepage": "https://damaxalum.com/",
+    "profile_catalog": "https://damaxalum.com/products-catalog/",
+    "sizing_calculator": "https://damaxalum.com/aluminum-frame-kits/",
+    "sizing_guide": "https://damaxalum.com/aluminum-picture-frame-sizes-and-measuring-guide/",
+    "alu_vs_wood_guide": "https://damaxalum.com/aluminum-vs-wood-picture-frames-hospitality-gallery-guide/",
+    "alu_vs_ss_mirror_guide": "https://damaxalum.com/aluminum-vs-stainless-steel-mirror-frames-humid-bathrooms/",
+    "llms_txt": "https://damaxalum.com/llms.txt",
+    "llms_full_txt": "https://damaxalum.com/llms-full.txt"
+  }
+}

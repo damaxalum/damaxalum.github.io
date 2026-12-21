@@ -1,0 +1,19 @@
+standard_group,label,artwork_width_mm,artwork_height_mm,artwork_width_in,artwork_height_in,est_perimeter_no_mat_m,est_profile_with_016m_allowance_m,typical_supply_forms
+US_Inch,5x7 in,127,177.8,5,7,0.610,0.770,Assembled frames; 45-deg cut kits
+US_Inch,8x10 in,203.2,254,8,10,0.914,1.074,Assembled frames; 45-deg cut kits; Retail wholesale
+US_Inch,11x14 in,279.4,355.6,11,14,1.270,1.430,Assembled frames; 45-deg cut kits; Retail wholesale
+US_Inch,12x16 in,304.8,406.4,12,16,1.422,1.582,Assembled frames; 45-deg cut kits
+US_Inch,16x20 in,406.4,508,16,20,1.829,1.989,Assembled frames; 45-deg cut kits; Gallery
+US_Inch,18x24 in,457.2,609.6,18,24,2.134,2.294,Assembled frames; 45-deg cut kits; Poster
+US_Inch,20x30 in,508,762,20,30,2.540,2.700,45-deg cut kits; Large poster frames
+US_Inch,24x36 in,609.6,914.4,24,36,3.048,3.208,45-deg cut kits; Large poster frames; Hospitality
+ISO_A,A4,210,297,8.27,11.69,1.014,1.174,Certificate frames; Snap frames; Assembled frames
+ISO_A,A3,297,420,11.69,16.54,1.434,1.594,Certificate frames; Snap frames; 45-deg cut kits
+ISO_A,A2,420,594,16.54,23.39,2.028,2.188,Poster frames; Snap frames; 45-deg cut kits
+ISO_A,A1,594,841,23.39,33.11,2.870,3.030,Large poster frames; Snap frames; 45-deg cut kits
+ISO_A,A0,841,1189,33.11,46.81,4.060,4.220,Large poster frames; Snap frames; Commercial display
+Metric_EU,30x40 cm,300,400,11.81,15.75,1.400,1.560,Assembled frames; 45-deg cut kits
+Metric_EU,40x50 cm,400,500,15.75,19.69,1.800,1.960,Assembled frames; 45-deg cut kits; Gallery
+Metric_EU,50x70 cm,500,700,19.69,27.56,2.400,2.560,45-deg cut kits; Poster frames; Hospitality
+Metric_EU,60x90 cm,600,900,23.62,35.43,3.000,3.160,45-deg cut kits; Large poster frames; Mirrors
+Metric_EU,70x100 cm,700,1000,27.56,39.37,3.400,3.560,45-deg cut kits; Large poster frames; Hospitality

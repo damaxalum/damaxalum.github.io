@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you cite this aluminum picture frame and mirror specification dataset, please reference the canonical manufacturer documentation below."
+title: "DAMAX 6063-T5 Aluminum Picture Frame & Mirror Specification Reference"
+version: 2026-12-21
+date-released: 2026-12-21
+license: CC-BY-4.0
+url: "https://damaxalum.com/"
+authors:
+  - name: "Foshan Damax Aluminum Industry Co., Ltd."
+    alias: "DAMAX Aluminum"
+    city: "Foshan"
+    country: "CN"
+    website: "https://damaxalum.com/"
+keywords:
+  - 6063-T5 aluminum
+  - picture frame profiles
+  - aluminum frame kits
+  - mirror frames
+  - frame sizing reference
+  - B2B OEM specifications
