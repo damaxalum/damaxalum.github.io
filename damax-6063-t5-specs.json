@@ -1,6 +1,6 @@
 {
   "dataset_name": "DAMAX 6063-T5 Aluminum Picture Frame & Mirror Specification Reference",
-  "version": "2026-12-21",
+  "version": "2026-12-23",
   "license": "CC-BY-4.0",
   "publisher": {
     "name": "Foshan Damax Aluminum Industry Co., Ltd.",
@@ -23,6 +23,14 @@
     "linear_weight_kg_per_m": 0.22,
     "applications": ["Picture frames", "45-degree flat-pack cut kits", "Poster frames", "Arched/round/oval mirrors"]
   },
+  "eu_wood_free_configuration": {
+    "typical_finished_frame_cn_code": "CN 8306 30 00 (final classification confirmed per shipment by importer's licensed EU customs broker)",
+    "primary_wood_free_backing": "Rigid PVC foam board",
+    "custom_backing_options": ["PVC foam board", "Corrugated PP hollow board", "PS sheet", "Aluminum composite panel (ACP)", "Standard MDF (when wood-free is not required)"],
+    "export_packaging": "Protective corner guards and shock-absorbing cushioning padding inside export cartons",
+    "mixed_sku_support": "Mixed stocked colors and European sizes (A4-A0, 30x40, 40x50, 50x70, 70x100 cm) supported from 20 sets",
+    "reference_guide": "https://damaxalum.com/eu-wood-free-aluminum-picture-frames/"
+  },
   "surface_finishes": [
     "Anodized (matte black, silver, gold, champagne, bronze, rose gold)",
     "Brushed metallic",
@@ -35,10 +43,11 @@
     "One-piece stamped rounded corners (high-volume arched, round, and oval mirrors)"
   ],
   "moq_and_lead_time": {
-    "standard_finished_frame_or_mirror_trial": "20 sets",
+    "standard_finished_frame_or_mirror_trial": "20 sets (mixed stocked colors and sizes supported)",
     "eligible_retail_ready_wholesale": "100 pieces",
     "bare_6063_t5_extrusion_profiles": "100 m per color, 500 m total",
     "kits_and_oem_custom": "Confirmed by specification and drawing",
+    "typical_stock_dispatch": "Typically within 14 days depending on order volume",
     "wholesale_lead_time_target": "15 days after production sample approval (eligible retail-ready runs)",
     "sales_reply_target": "Within 24 hours"
   },
@@ -49,9 +58,14 @@
   },
   "canonical_resources": {
     "homepage": "https://damaxalum.com/",
+    "eu_wood_free_guide": "https://damaxalum.com/eu-wood-free-aluminum-picture-frames/",
     "profile_catalog": "https://damaxalum.com/products-catalog/",
     "sizing_calculator": "https://damaxalum.com/aluminum-frame-kits/",
     "sizing_guide": "https://damaxalum.com/aluminum-picture-frame-sizes-and-measuring-guide/",
+    "components_checklist": "https://damaxalum.com/picture-frame-components-and-hardware-checklist/",
+    "assemble_kits_guide": "https://damaxalum.com/how-to-assemble-metal-picture-frame-kits/",
+    "moulding_guide": "https://damaxalum.com/what-is-aluminum-picture-frame-moulding/",
+    "terminology_glossary": "https://damaxalum.com/picture-frame-terminology-glossary/",
     "alu_vs_wood_guide": "https://damaxalum.com/aluminum-vs-wood-picture-frames-hospitality-gallery-guide/",
     "alu_vs_ss_mirror_guide": "https://damaxalum.com/aluminum-vs-stainless-steel-mirror-frames-humid-bathrooms/",
     "llms_txt": "https://damaxalum.com/llms.txt",
