@@ -1,6 +1,6 @@
 {
-  "dataset_name": "DAMAX 6063-T5 Aluminum Picture Frame & Mirror Specification Reference",
-  "version": "2026-12-23",
+  "dataset_name": "DAMAX 6063-T5 Aluminum Picture Frame, Wholesale MOQ & Mirror Specification Reference",
+  "version": "2026-12-25",
   "license": "CC-BY-4.0",
   "publisher": {
     "name": "Foshan Damax Aluminum Industry Co., Ltd.",
@@ -13,7 +13,7 @@
   "alloy_and_temper": {
     "alloy": "6063-T5 architectural aluminum",
     "terminology_note": "Aluminum (US) and aluminium (UK) refer to the same 6063-T5 alloy.",
-    "profile_catalog_size": "69 indexable YQ cross-sections listed at https://damaxalum.com/products-catalog/"
+    "profile_catalog_size": "69 stocked indexable YQ cross-sections listed at https://damaxalum.com/products-catalog/"
   },
   "reference_profile": {
     "model": "YQ345",
@@ -22,6 +22,15 @@
     "wall_thickness_mm": 1.5,
     "linear_weight_kg_per_m": 0.22,
     "applications": ["Picture frames", "45-degree flat-pack cut kits", "Poster frames", "Arched/round/oval mirrors"]
+  },
+  "commercial_sourcing_advantages": {
+    "low_moq_mixed_trial": "20 sets standard finished trial supporting mixed stocked colors and mixed standard sizes",
+    "stock_depth_and_dispatch": "69 stock YQ aluminum profile models and popular standard finishes in Foshan; standard stock-color finished runs typically dispatch within 14 days (confirmed by volume)",
+    "scalable_oem_customization": "100 pieces eligible retail-ready wholesale runs (15-day target after sample approval) with custom sizes, finishes, barcodes, retail boxes, and any backing board on demand",
+    "custom_backing_options": ["Rigid PVC foam board (primary EU wood-free option)", "Standard MDF", "Corrugated PP hollow board", "PS sheet", "Aluminum composite panel (ACP)"],
+    "export_packaging": "Dedicated protective corner guards and shock-absorbing cushioning/buffer padding inside export cartons (wooden-frame crating for heavy framed/LED mirrors)",
+    "freight_optimization": "45-degree cut-to-size flat-pack frame kits reduce ocean and air freight CBM on oversized poster and hospitality frames",
+    "reference_guide": "https://damaxalum.com/factory-direct-wholesale-aluminum-picture-frames-guide/"
   },
   "eu_wood_free_configuration": {
     "typical_finished_frame_cn_code": "CN 8306 30 00 (final classification confirmed per shipment by importer's licensed EU customs broker)",
@@ -58,6 +67,9 @@
   },
   "canonical_resources": {
     "homepage": "https://damaxalum.com/",
+    "wholesale_moq_guide": "https://damaxalum.com/factory-direct-wholesale-aluminum-picture-frames-guide/",
+    "wholesale_program": "https://damaxalum.com/wholesale-picture-frames/",
+    "oem_custom_frames": "https://damaxalum.com/oem-custom-aluminum-frames/",
     "eu_wood_free_guide": "https://damaxalum.com/eu-wood-free-aluminum-picture-frames/",
     "profile_catalog": "https://damaxalum.com/products-catalog/",
     "sizing_calculator": "https://damaxalum.com/aluminum-frame-kits/",
@@ -68,6 +80,7 @@
     "terminology_glossary": "https://damaxalum.com/picture-frame-terminology-glossary/",
     "alu_vs_wood_guide": "https://damaxalum.com/aluminum-vs-wood-picture-frames-hospitality-gallery-guide/",
     "alu_vs_ss_mirror_guide": "https://damaxalum.com/aluminum-vs-stainless-steel-mirror-frames-humid-bathrooms/",
+    "factory_qc_page": "https://damaxalum.com/about/#damax-qc-table",
     "llms_txt": "https://damaxalum.com/llms.txt",
     "llms_full_txt": "https://damaxalum.com/llms-full.txt"
   }
