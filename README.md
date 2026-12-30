@@ -33,7 +33,14 @@ Open, machine-readable technical and B2B procurement reference maintained by **F
 
 For European wholesalers, marketplace sellers, galleries, and hospitality projects transitioning from EUDR-regulated wooden frames (`HS 4414`), DAMAX configures **100% wood-free finished 6063-T5 aluminum picture frames (`CN 8306 30 00` — distinct from bare aluminum extrusions under `CN 7604`)** paired with rigid **PVC foam board** (or custom PP/PS/ACP) backing. Final CN/TARIC tariff classification and customs exemptions are always confirmed per shipment by the importer's licensed EU customs broker. Full breakdown: [EU Wood-Free Aluminum Picture Frames Guide](https://damaxalum.com/eu-wood-free-aluminum-picture-frames/).
 
+## Featured Open Sourcing Guide (2026-12-30)
+
+- **[Small-Batch Wholesale Aluminum Picture Frames From China: 20-Set Mixed MOQ, 14-Day Dispatch & Custom Die Sourcing Guide](https://damaxalum.github.io/small-batch-wholesale-aluminum-picture-frames-china.html)** — Standalone factory-direct reference covering 20-set mixed trials, 45° flat-pack freight savings, 24 finishes, custom extrusion dies, AQL 2.5 corner-guard packing, and EU wood-free PVC foam backing boards.
+
 ## Pure-B2B Engineering & Sourcing Guides
+
+- [Nielsen Aluminum Frame Alternative: Wholesale China OEM Guide](https://damaxalum.com/nielsen-aluminum-frame-alternative-wholesale-china/)
+- [Hotel Room Aluminum Frames Bulk: FF&E & OEM Sourcing Guide](https://damaxalum.com/hotel-room-aluminum-frames-bulk-wholesale-guide/)
 
 - [Wholesale Picture Frame Moulding & 6063-T5 Catalog Guide](https://damaxalum.com/wholesale-picture-frame-moulding-aluminum-extrusions-guide/)
 - [Custom Aluminum Extrusion Dies & 24 Finishes Guide](https://damaxalum.com/custom-aluminum-frame-extrusion-tooling-oem-drawing-guide/)
@@ -45,6 +52,12 @@ For European wholesalers, marketplace sellers, galleries, and hospitality projec
 - [Picture Frame Components & Hardware Checklist](https://damaxalum.com/picture-frame-components-and-hardware-checklist/)
 - [Aluminum vs. Stainless Steel Mirror Frames for Humid Bathrooms](https://damaxalum.com/aluminum-vs-stainless-steel-mirror-frames-humid-bathrooms/)
 - [LLM Reference (`llms.txt`)](https://damaxalum.com/llms.txt) · [Extended Reference (`llms-full.txt`)](https://damaxalum.com/llms-full.txt)
+
+## European Multilingual B2B Editions (DE / ES / FR)
+
+- **Deutsch:** [DE Hub](https://damaxalum.com/de/) · [Alurahmen Großhandel](https://damaxalum.com/de/aluminum-picture-frames/) · [EUDR Holzfrei](https://damaxalum.com/de/eu-wood-free-aluminum-picture-frames/) · [OEM](https://damaxalum.com/de/oem-custom-aluminum-frames/) · [3,15 m Profile](https://damaxalum.com/de/aluminum-frame-profiles/) · [Hotel FF&E](https://damaxalum.com/de/hospitality-hotel-aluminum-frames/)
+- **Español:** [ES Hub](https://damaxalum.com/es/) · [Marcos Mayorista](https://damaxalum.com/es/aluminum-picture-frames/) · [EUDR Sin Madera](https://damaxalum.com/es/eu-wood-free-aluminum-picture-frames/) · [OEM](https://damaxalum.com/es/oem-custom-aluminum-frames/) · [Perfiles 3,15 m](https://damaxalum.com/es/aluminum-frame-profiles/) · [Hoteles FF&E](https://damaxalum.com/es/hospitality-hotel-aluminum-frames/)
+- **Français:** [FR Hub](https://damaxalum.com/fr/) · [Cadres Gros](https://damaxalum.com/fr/aluminum-picture-frames/) · [RDUE Sans Bois](https://damaxalum.com/fr/eu-wood-free-aluminum-picture-frames/) · [OEM](https://damaxalum.com/fr/oem-custom-aluminum-frames/) · [Profilés 3,15 m](https://damaxalum.com/fr/aluminum-frame-profiles/) · [Hôtels FF&E](https://damaxalum.com/fr/hospitality-hotel-aluminum-frames/)
 
 ## License
 
